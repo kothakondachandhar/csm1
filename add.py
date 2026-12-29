@@ -1,4 +1,4 @@
-x = 10
-y = 20
+x = int(input())
+y = int(input())
 print(x+y)
 # Modified by Sahithi
