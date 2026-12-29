@@ -1,3 +1,4 @@
-x = int(input("Enter integer"))
-y = int(input("Enter integer"))
-print(x+y)
+a=int(input("Enter first integer:"))
+b=int(input("Enter second integer:"))
+sum=a+b
+print("Addition=",sum)
